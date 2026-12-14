@@ -28,6 +28,17 @@ def apply_h(H, xy):
     return p[:, :2] / p[:, 2:3]
 
 
+def apply_h_w(H, xy):
+    """Like apply_h, but also returns w, the third coordinate before the division.
+    w <= 0 means the point is behind the camera of the target frame (it crossed the horizon
+    of the plane) and must not be drawn. [beyond the lecture] Hartley & Zisserman, Multiple
+    View Geometry, 2nd ed., sec. 21 (oriented projective geometry, "cheirality")."""
+    p = to_h(np.asarray(xy, np.float64)) @ H.T
+    w = p[:, 2]
+    with np.errstate(all="ignore"):
+        return p[:, :2] / w[:, None], w
+
+
 def normalize_points(xy):
     """Similarity T with T xy having mean 0 and mean distance sqrt(2) from the origin."""
     c = xy.mean(axis=0)
