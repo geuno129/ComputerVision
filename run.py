@@ -36,8 +36,9 @@ def run_panorama(a):
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--panorama", action="store_true", help="build one panorama")
-    p.add_argument("--exp", default=None, help="run one experiment: E2 (more are added as they are built)")
+    p.add_argument("--exp", default=None, help="run one experiment (E1a, E1b, E2, ..., E9) or all")
     p.add_argument("--frames", default="frames/set1")
+    p.add_argument("--video", default="set1.mp4", help="Set 1 video, for E7")
     p.add_argument("--name", default="set1")
     p.add_argument("--out", default="results")
     p.add_argument("--detector", default="harris", choices=["harris", "sift"])
@@ -53,10 +54,14 @@ def main():
     if a.band != "full":
         a.band = float(a.band)
     if a.exp:
-        from experiments import EXPERIMENTS
-        if a.exp not in EXPERIMENTS:
-            raise SystemExit(f"unknown experiment {a.exp}; available: {', '.join(EXPERIMENTS)}")
-        EXPERIMENTS[a.exp](frames=a.frames, detector=a.detector, iters=a.iters, tau=a.tau, seed=a.seed)
+        from experiments import EXPERIMENTS, run_all
+        kw = dict(frames=a.frames, detector=a.detector, iters=a.iters, tau=a.tau, seed=a.seed, video=a.video)
+        if a.exp.lower() == "all":
+            run_all(**kw)
+        elif a.exp in EXPERIMENTS:
+            EXPERIMENTS[a.exp](**kw)
+        else:
+            raise SystemExit(f"unknown experiment {a.exp}; available: {', '.join(EXPERIMENTS)}, all")
     elif a.panorama:
         run_panorama(a)
     else:
