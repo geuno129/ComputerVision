@@ -39,7 +39,7 @@ def main():
     p.add_argument("--frames", default="frames/set1")
     p.add_argument("--name", default="set1")
     p.add_argument("--out", default="results")
-    p.add_argument("--detector", default="harris", choices=["harris"])
+    p.add_argument("--detector", default="harris", choices=["harris", "sift"])
     p.add_argument("--ratio", type=float, default=0.75)
     p.add_argument("--iters", type=int, default=500)
     p.add_argument("--tau", type=float, default=3.0)

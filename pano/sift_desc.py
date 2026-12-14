@@ -58,10 +58,14 @@ def dominant_orientation(img, xy, spacing=1.0):
     highest bin is the dominant orientation (radians). Also returns the histograms."""
     p = sample_patches(img, xy, np.zeros(len(xy)), spacing)
     mag, ori = patch_gradients(p)
+    # samples outside the image are NaN: they add nothing to the histogram (fix 12/14: a key-point
+    # near the border made the bin index NaN -> crash; Harris never hit it, its border is 10 px)
+    out = ~np.isfinite(mag) | ~np.isfinite(ori)
+    mag = np.where(out, 0.0, mag); ori = np.where(out, 0.0, ori)
     b = np.minimum((ori / (2 * np.pi) * ORI_BINS).astype(int), ORI_BINS - 1)
     hist = np.zeros((len(xy), ORI_BINS))
     np.add.at(hist, (np.repeat(np.arange(len(xy)), b[0].size), b.reshape(len(xy), -1).ravel()),
-              np.nan_to_num(mag).reshape(len(xy), -1).ravel())
+              mag.reshape(len(xy), -1).ravel())
     peak = hist.argmax(axis=1)
     return (peak + 0.5) * (2 * np.pi / ORI_BINS), hist
 
@@ -81,6 +85,8 @@ def describe_sift(img, xy, spacing=1.0):
     p = sample_patches(img, xy, theta, spacing)
     ok = ~np.isnan(p).reshape(len(xy), -1).any(axis=1)
     p, xy_idx, theta = p[ok], np.nonzero(ok)[0], theta[ok]
+    if len(p) == 0:                                                # every window ran off the image
+        return np.zeros((0, 128), np.float32), xy_idx, theta
     mag, ori = patch_gradients(p)                                  # (K, 16, 16)
     # step 4: 4x4 cells, 8 orientation bins of 45 deg each, magnitude-weighted (hard binning)
     K = len(p)

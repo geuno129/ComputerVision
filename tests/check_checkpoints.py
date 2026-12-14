@@ -1,6 +1,6 @@
 """Check the hand-picked check points before using them in E3.
 
-    python tests/check_checkpoints.py                    # reads checkpoints/set1.json
+    python tests/check_checkpoints.py                    # reads checkpoints/check_point_set1.json
 
   1. the file has 5 points per pair, each [x, y, x', y'] inside the 1280 x 720 frames
   2. draws the points, numbered, on both frames of each pair -> results/checkpoints_<pair>.jpg
@@ -14,7 +14,7 @@ sys.path.insert(0, '.'); os.makedirs('results', exist_ok=True)
 from pano.pipeline import load_frames, pairwise_homographies
 from pano.homography import apply_h
 
-path = sys.argv[1] if len(sys.argv) > 1 else 'checkpoints/set1.json'
+path = sys.argv[1] if len(sys.argv) > 1 else 'checkpoints/check_point_set1.json'
 frames_dir = sys.argv[2] if len(sys.argv) > 2 else 'frames/set1'
 cp = json.load(open(path, encoding='utf-8'))
 files, color, gray = load_frames(frames_dir)

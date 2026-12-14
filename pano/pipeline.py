@@ -5,6 +5,7 @@ import cv2
 from .filters import load_gray, gaussian_blur
 from .harris import detect_harris
 from .sift_desc import describe_sift
+from .sift_detect import detect_sift
 from .match import match_ratio
 from .homography import ransac
 from .chain import chain_homographies, reference_index, canvas_for
@@ -28,7 +29,25 @@ def features(gray, detector="harris", desc_sigma=1.5):
         xy, _ = detect_harris(gray)
         d, keep, _ = describe_sift(gaussian_blur(gray, desc_sigma), xy)
         return xy[keep], d
-    raise ValueError(f"unknown detector {detector}")       # 'sift' is added in step 8
+    if detector == "sift":
+        kp, G, _ = detect_sift(gray)
+        return describe_sift_keypoints(kp, G)
+    raise ValueError(f"unknown detector {detector}")
+
+
+def describe_sift_keypoints(kp, G):
+    """Descriptors for SIFT key-points: each one is described in the Gaussian image G[octave][level]
+    it was found in, with a 16 x 16 window of that octave's pixels (Lecture 6, slide 87).
+    Returns (xy in input-image pixels, desc)."""
+    xy_all, d_all = [], []
+    for o in np.unique(kp["octave"]).astype(int):
+        for lv in np.unique(kp["level"][kp["octave"] == o]).astype(int):
+            sel = np.nonzero((kp["octave"] == o) & (kp["level"] == lv))[0]
+            d, keep, _ = describe_sift(G[o][lv], kp["xy_oct"][sel])
+            xy_all.append(kp["xy"][sel[keep]]); d_all.append(d)
+    if not xy_all:
+        return np.zeros((0, 2)), np.zeros((0, 128), np.float32)
+    return np.concatenate(xy_all), np.concatenate(d_all)
 
 
 def pairwise_homographies(gray, detector="harris", ratio=0.75, iters=500, tau=3.0,
