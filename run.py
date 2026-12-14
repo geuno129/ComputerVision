@@ -36,6 +36,7 @@ def run_panorama(a):
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--panorama", action="store_true", help="build one panorama")
+    p.add_argument("--exp", default=None, help="run one experiment: E2 (more are added as they are built)")
     p.add_argument("--frames", default="frames/set1")
     p.add_argument("--name", default="set1")
     p.add_argument("--out", default="results")
@@ -51,7 +52,12 @@ def main():
     a = p.parse_args()
     if a.band != "full":
         a.band = float(a.band)
-    if a.panorama:
+    if a.exp:
+        from experiments import EXPERIMENTS
+        if a.exp not in EXPERIMENTS:
+            raise SystemExit(f"unknown experiment {a.exp}; available: {', '.join(EXPERIMENTS)}")
+        EXPERIMENTS[a.exp](frames=a.frames, detector=a.detector, iters=a.iters, tau=a.tau, seed=a.seed)
+    elif a.panorama:
         run_panorama(a)
     else:
         p.print_help()
