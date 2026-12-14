@@ -1,0 +1,73 @@
+{
+  "settings": {
+    "detector": "harris",
+    "canvas_cap": "2 frame widths / 1 frame height on each side of the reference (chain.canvas_for)",
+    "area_ratio": "pixels the frame covers on the canvas / its own pixels (cut at the cap)"
+  },
+  "rows": [
+    {
+      "reference": "first (frame 0)",
+      "frame": 0,
+      "canvas_w": 3841,
+      "canvas_h": 2161,
+      "area_ratio": 1.0,
+      "crosses_90deg": false
+    },
+    {
+      "reference": "first (frame 0)",
+      "frame": 1,
+      "canvas_w": 3841,
+      "canvas_h": 2161,
+      "area_ratio": 2.47,
+      "crosses_90deg": false
+    },
+    {
+      "reference": "first (frame 0)",
+      "frame": 2,
+      "canvas_w": 3841,
+      "canvas_h": 2161,
+      "area_ratio": 4.73,
+      "crosses_90deg": true
+    },
+    {
+      "reference": "first (frame 0)",
+      "frame": 3,
+      "canvas_w": 3841,
+      "canvas_h": 2161,
+      "area_ratio": 4.18,
+      "crosses_90deg": true
+    },
+    {
+      "reference": "middle (frame 1)",
+      "frame": 0,
+      "canvas_w": 5657,
+      "canvas_h": 2161,
+      "area_ratio": 2.99,
+      "crosses_90deg": false
+    },
+    {
+      "reference": "middle (frame 1)",
+      "frame": 1,
+      "canvas_w": 5657,
+      "canvas_h": 2161,
+      "area_ratio": 1.0,
+      "crosses_90deg": false
+    },
+    {
+      "reference": "middle (frame 1)",
+      "frame": 2,
+      "canvas_w": 5657,
+      "canvas_h": 2161,
+      "area_ratio": 2.9,
+      "crosses_90deg": false
+    },
+    {
+      "reference": "middle (frame 1)",
+      "frame": 3,
+      "canvas_w": 5657,
+      "canvas_h": 2161,
+      "area_ratio": 4.86,
+      "crosses_90deg": true
+    }
+  ]
+}

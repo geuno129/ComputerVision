@@ -1,0 +1,9 @@
+﻿reference,frame,canvas_w,canvas_h,area_ratio,crosses_90deg
+first (frame 0),0,3841,2161,1.0,False
+first (frame 0),1,3841,2161,2.47,False
+first (frame 0),2,3841,2161,4.73,True
+first (frame 0),3,3841,2161,4.18,True
+middle (frame 1),0,5657,2161,2.99,False
+middle (frame 1),1,5657,2161,1.0,False
+middle (frame 1),2,5657,2161,2.9,False
+middle (frame 1),3,5657,2161,4.86,True

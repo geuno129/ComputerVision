@@ -1,0 +1,17 @@
+﻿frame,method,interp,outline_px,holes,hole_fraction,seconds
+0,forward,nearest,2748146,1901959,0.69209,0.34
+0,forward,bilinear,2748146,862717,0.31393,1.37
+0,inverse,nearest,2748146,0,0.0,0.44
+0,inverse,bilinear,2748146,0,0.0,1.13
+1,forward,nearest,917604,0,0.0,0.34
+1,forward,bilinear,917604,0,0.0,1.28
+1,inverse,nearest,917604,0,0.0,0.11
+1,inverse,bilinear,917604,0,0.0,0.24
+2,forward,nearest,2671347,1838708,0.68831,0.35
+2,forward,bilinear,2671347,828411,0.31011,1.39
+2,inverse,nearest,2671347,0,0.0,0.49
+2,inverse,bilinear,2671347,0,0.0,1.11
+3,forward,nearest,0,0,0.0,0.32
+3,forward,bilinear,0,0,0.0,1.2
+3,inverse,nearest,0,0,0.0,1.3
+3,inverse,bilinear,0,0,0.0,3.16

@@ -1,0 +1,13 @@
+﻿pair,model,normalized,inliers,checkpoint_error_px,cond_AtA_inliers
+0-1,4-point (best sample),False,47,5.939,37370000000000.0
+0-1,4-point (best sample),True,47,5.937,46.59
+0-1,refit (all inliers),False,46,5.76,36050000000000.0
+0-1,refit (all inliers),True,46,5.737,46.84
+1-2,4-point (best sample),False,28,5.001,41950000000000.0
+1-2,4-point (best sample),True,28,4.997,48.03
+1-2,refit (all inliers),False,27,4.92,40850000000000.0
+1-2,refit (all inliers),True,27,4.955,46.34
+2-3,4-point (best sample),False,246,4.187,37130000000000.0
+2-3,4-point (best sample),True,246,4.187,21.76
+2-3,refit (all inliers),False,273,3.139,36800000000000.0
+2-3,refit (all inliers),True,272,3.226,18.68

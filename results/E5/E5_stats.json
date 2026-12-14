@@ -1,0 +1,157 @@
+{
+  "settings": {
+    "detector": "harris",
+    "reference": 1,
+    "canvas": [
+      5657,
+      2161
+    ],
+    "holes": "pixels inside the eroded warped outline with no value"
+  },
+  "rows": [
+    {
+      "frame": 0,
+      "method": "forward",
+      "interp": "nearest",
+      "outline_px": 2748146,
+      "holes": 1901959,
+      "hole_fraction": 0.69209,
+      "seconds": 0.34
+    },
+    {
+      "frame": 0,
+      "method": "forward",
+      "interp": "bilinear",
+      "outline_px": 2748146,
+      "holes": 862717,
+      "hole_fraction": 0.31393,
+      "seconds": 1.37
+    },
+    {
+      "frame": 0,
+      "method": "inverse",
+      "interp": "nearest",
+      "outline_px": 2748146,
+      "holes": 0,
+      "hole_fraction": 0.0,
+      "seconds": 0.44
+    },
+    {
+      "frame": 0,
+      "method": "inverse",
+      "interp": "bilinear",
+      "outline_px": 2748146,
+      "holes": 0,
+      "hole_fraction": 0.0,
+      "seconds": 1.13
+    },
+    {
+      "frame": 1,
+      "method": "forward",
+      "interp": "nearest",
+      "outline_px": 917604,
+      "holes": 0,
+      "hole_fraction": 0.0,
+      "seconds": 0.34
+    },
+    {
+      "frame": 1,
+      "method": "forward",
+      "interp": "bilinear",
+      "outline_px": 917604,
+      "holes": 0,
+      "hole_fraction": 0.0,
+      "seconds": 1.28
+    },
+    {
+      "frame": 1,
+      "method": "inverse",
+      "interp": "nearest",
+      "outline_px": 917604,
+      "holes": 0,
+      "hole_fraction": 0.0,
+      "seconds": 0.11
+    },
+    {
+      "frame": 1,
+      "method": "inverse",
+      "interp": "bilinear",
+      "outline_px": 917604,
+      "holes": 0,
+      "hole_fraction": 0.0,
+      "seconds": 0.24
+    },
+    {
+      "frame": 2,
+      "method": "forward",
+      "interp": "nearest",
+      "outline_px": 2671347,
+      "holes": 1838708,
+      "hole_fraction": 0.68831,
+      "seconds": 0.35
+    },
+    {
+      "frame": 2,
+      "method": "forward",
+      "interp": "bilinear",
+      "outline_px": 2671347,
+      "holes": 828411,
+      "hole_fraction": 0.31011,
+      "seconds": 1.39
+    },
+    {
+      "frame": 2,
+      "method": "inverse",
+      "interp": "nearest",
+      "outline_px": 2671347,
+      "holes": 0,
+      "hole_fraction": 0.0,
+      "seconds": 0.49
+    },
+    {
+      "frame": 2,
+      "method": "inverse",
+      "interp": "bilinear",
+      "outline_px": 2671347,
+      "holes": 0,
+      "hole_fraction": 0.0,
+      "seconds": 1.11
+    },
+    {
+      "frame": 3,
+      "method": "forward",
+      "interp": "nearest",
+      "outline_px": 0,
+      "holes": 0,
+      "hole_fraction": 0.0,
+      "seconds": 0.32
+    },
+    {
+      "frame": 3,
+      "method": "forward",
+      "interp": "bilinear",
+      "outline_px": 0,
+      "holes": 0,
+      "hole_fraction": 0.0,
+      "seconds": 1.2
+    },
+    {
+      "frame": 3,
+      "method": "inverse",
+      "interp": "nearest",
+      "outline_px": 0,
+      "holes": 0,
+      "hole_fraction": 0.0,
+      "seconds": 1.3
+    },
+    {
+      "frame": 3,
+      "method": "inverse",
+      "interp": "bilinear",
+      "outline_px": 0,
+      "holes": 0,
+      "hole_fraction": 0.0,
+      "seconds": 3.16
+    }
+  ]
+}

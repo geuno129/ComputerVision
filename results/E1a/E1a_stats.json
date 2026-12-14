@@ -1,0 +1,146 @@
+{
+  "settings": {
+    "frames": "frames/set1",
+    "ratio": 0.75,
+    "iters": 500,
+    "tau": 3.0,
+    "seed": 0,
+    "downscale_frame": "frames/set1\\frame_000.jpg",
+    "tol_downscaled_px": 2.0,
+    "adjacent_correct": "RANSAC inliers (tau px); precision = inlier ratio"
+  },
+  "rows": [
+    {
+      "detector": "harris",
+      "test": "downscaled 1.5x",
+      "keypoints_a": 927,
+      "keypoints_b": 417,
+      "matches": 25,
+      "correct": 15,
+      "precision": 0.6,
+      "ransac_inliers": null,
+      "checkpoint_error_px": null
+    },
+    {
+      "detector": "harris",
+      "test": "downscaled 2.0x",
+      "keypoints_a": 927,
+      "keypoints_b": 241,
+      "matches": 15,
+      "correct": 0,
+      "precision": 0.0,
+      "ransac_inliers": null,
+      "checkpoint_error_px": null
+    },
+    {
+      "detector": "harris",
+      "test": "downscaled 3.0x",
+      "keypoints_a": 927,
+      "keypoints_b": 89,
+      "matches": 19,
+      "correct": 0,
+      "precision": 0.0,
+      "ransac_inliers": null,
+      "checkpoint_error_px": null
+    },
+    {
+      "detector": "harris",
+      "test": "adjacent 0-1",
+      "keypoints_a": 927,
+      "keypoints_b": 1022,
+      "matches": 67,
+      "correct": 46,
+      "precision": 0.687,
+      "ransac_inliers": 46,
+      "checkpoint_error_px": 5.74
+    },
+    {
+      "detector": "harris",
+      "test": "adjacent 1-2",
+      "keypoints_a": 1022,
+      "keypoints_b": 1503,
+      "matches": 49,
+      "correct": 27,
+      "precision": 0.551,
+      "ransac_inliers": 27,
+      "checkpoint_error_px": 4.95
+    },
+    {
+      "detector": "harris",
+      "test": "adjacent 2-3",
+      "keypoints_a": 1503,
+      "keypoints_b": 1886,
+      "matches": 398,
+      "correct": 272,
+      "precision": 0.683,
+      "ransac_inliers": 272,
+      "checkpoint_error_px": 3.23
+    },
+    {
+      "detector": "sift",
+      "test": "downscaled 1.5x",
+      "keypoints_a": 330,
+      "keypoints_b": 130,
+      "matches": 39,
+      "correct": 16,
+      "precision": 0.41,
+      "ransac_inliers": null,
+      "checkpoint_error_px": null
+    },
+    {
+      "detector": "sift",
+      "test": "downscaled 2.0x",
+      "keypoints_a": 330,
+      "keypoints_b": 69,
+      "matches": 76,
+      "correct": 54,
+      "precision": 0.711,
+      "ransac_inliers": null,
+      "checkpoint_error_px": null
+    },
+    {
+      "detector": "sift",
+      "test": "downscaled 3.0x",
+      "keypoints_a": 330,
+      "keypoints_b": 35,
+      "matches": 35,
+      "correct": 10,
+      "precision": 0.286,
+      "ransac_inliers": null,
+      "checkpoint_error_px": null
+    },
+    {
+      "detector": "sift",
+      "test": "adjacent 0-1",
+      "keypoints_a": 330,
+      "keypoints_b": 464,
+      "matches": 36,
+      "correct": 13,
+      "precision": 0.361,
+      "ransac_inliers": 13,
+      "checkpoint_error_px": 6.03
+    },
+    {
+      "detector": "sift",
+      "test": "adjacent 1-2",
+      "keypoints_a": 464,
+      "keypoints_b": 757,
+      "matches": 26,
+      "correct": 12,
+      "precision": 0.462,
+      "ransac_inliers": 12,
+      "checkpoint_error_px": 4.35
+    },
+    {
+      "detector": "sift",
+      "test": "adjacent 2-3",
+      "keypoints_a": 757,
+      "keypoints_b": 764,
+      "matches": 162,
+      "correct": 82,
+      "precision": 0.506,
+      "ransac_inliers": 82,
+      "checkpoint_error_px": 7.66
+    }
+  ]
+}

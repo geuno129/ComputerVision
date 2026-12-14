@@ -1,0 +1,13 @@
+﻿detector,test,keypoints_a,keypoints_b,matches,correct,precision,ransac_inliers,checkpoint_error_px
+harris,downscaled 1.5x,927,417,25,15,0.6,,
+harris,downscaled 2.0x,927,241,15,0,0.0,,
+harris,downscaled 3.0x,927,89,19,0,0.0,,
+harris,adjacent 0-1,927,1022,67,46,0.687,46,5.74
+harris,adjacent 1-2,1022,1503,49,27,0.551,27,4.95
+harris,adjacent 2-3,1503,1886,398,272,0.683,272,3.23
+sift,downscaled 1.5x,330,130,39,16,0.41,,
+sift,downscaled 2.0x,330,69,76,54,0.711,,
+sift,downscaled 3.0x,330,35,35,10,0.286,,
+sift,adjacent 0-1,330,464,36,13,0.361,13,6.03
+sift,adjacent 1-2,464,757,26,12,0.462,12,4.35
+sift,adjacent 2-3,757,764,162,82,0.506,82,7.66

@@ -1,0 +1,107 @@
+{
+  "settings": {
+    "detector": "harris",
+    "iters": 500,
+    "tau": 3.0,
+    "seed": 0,
+    "cond": "largest / second-smallest eigenvalue of A^T A built from the inliers"
+  },
+  "rows": [
+    {
+      "pair": "0-1",
+      "model": "4-point (best sample)",
+      "normalized": false,
+      "inliers": 47,
+      "checkpoint_error_px": 5.939,
+      "cond_AtA_inliers": 37370000000000.0
+    },
+    {
+      "pair": "0-1",
+      "model": "4-point (best sample)",
+      "normalized": true,
+      "inliers": 47,
+      "checkpoint_error_px": 5.937,
+      "cond_AtA_inliers": 46.59
+    },
+    {
+      "pair": "0-1",
+      "model": "refit (all inliers)",
+      "normalized": false,
+      "inliers": 46,
+      "checkpoint_error_px": 5.76,
+      "cond_AtA_inliers": 36050000000000.0
+    },
+    {
+      "pair": "0-1",
+      "model": "refit (all inliers)",
+      "normalized": true,
+      "inliers": 46,
+      "checkpoint_error_px": 5.737,
+      "cond_AtA_inliers": 46.84
+    },
+    {
+      "pair": "1-2",
+      "model": "4-point (best sample)",
+      "normalized": false,
+      "inliers": 28,
+      "checkpoint_error_px": 5.001,
+      "cond_AtA_inliers": 41950000000000.0
+    },
+    {
+      "pair": "1-2",
+      "model": "4-point (best sample)",
+      "normalized": true,
+      "inliers": 28,
+      "checkpoint_error_px": 4.997,
+      "cond_AtA_inliers": 48.03
+    },
+    {
+      "pair": "1-2",
+      "model": "refit (all inliers)",
+      "normalized": false,
+      "inliers": 27,
+      "checkpoint_error_px": 4.92,
+      "cond_AtA_inliers": 40850000000000.0
+    },
+    {
+      "pair": "1-2",
+      "model": "refit (all inliers)",
+      "normalized": true,
+      "inliers": 27,
+      "checkpoint_error_px": 4.955,
+      "cond_AtA_inliers": 46.34
+    },
+    {
+      "pair": "2-3",
+      "model": "4-point (best sample)",
+      "normalized": false,
+      "inliers": 246,
+      "checkpoint_error_px": 4.187,
+      "cond_AtA_inliers": 37130000000000.0
+    },
+    {
+      "pair": "2-3",
+      "model": "4-point (best sample)",
+      "normalized": true,
+      "inliers": 246,
+      "checkpoint_error_px": 4.187,
+      "cond_AtA_inliers": 21.76
+    },
+    {
+      "pair": "2-3",
+      "model": "refit (all inliers)",
+      "normalized": false,
+      "inliers": 273,
+      "checkpoint_error_px": 3.139,
+      "cond_AtA_inliers": 36800000000000.0
+    },
+    {
+      "pair": "2-3",
+      "model": "refit (all inliers)",
+      "normalized": true,
+      "inliers": 272,
+      "checkpoint_error_px": 3.226,
+      "cond_AtA_inliers": 18.68
+    }
+  ]
+}

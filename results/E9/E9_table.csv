@@ -1,0 +1,3 @@
+﻿detector,keypoints_a,keypoints_b,matches,inliers,inlier_ratio,matches_within_3px,matches_3_to_20px,matches_over_20px
+harris,726,1711,4,4,1.0,4,0,0
+sift,305,777,12,4,0.333,4,0,8

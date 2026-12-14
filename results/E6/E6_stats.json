@@ -1,0 +1,42 @@
+{
+  "settings": {
+    "detector": "harris",
+    "seam_centres_canvas_px": [
+      [
+        2180,
+        1079
+      ],
+      [
+        2740,
+        1079
+      ],
+      [
+        3713,
+        1256
+      ]
+    ],
+    "seam_step": "mean |colour(x+1) - colour(x-1)| at the overlap centre line, 0-255 scale"
+  },
+  "rows": [
+    {
+      "band": "0",
+      "seam_step_mean": 23.66
+    },
+    {
+      "band": "10",
+      "seam_step_mean": 8.79
+    },
+    {
+      "band": "50",
+      "seam_step_mean": 6.85
+    },
+    {
+      "band": "200",
+      "seam_step_mean": 6.7
+    },
+    {
+      "band": "full",
+      "seam_step_mean": 6.8
+    }
+  ]
+}
