@@ -24,7 +24,7 @@ pip install -r requirements.txt
 
 | 데이터 | 위치 |
 |---|---|
-| 원본 영상 4개 | 클라우드 링크: https://drive.google.com/drive/folders/1ZN7XfzPXzPzNzA87VR6zmYXuV9eUg0-a?usp=sharing |
+| 원본 영상 2개, Set1과 Set2 | 클라우드 링크: https://drive.google.com/drive/folders/1ZN7XfzPXzPzNzA87VR6zmYXuV9eUg0-a?usp=sharing |
 | Set 1 추출 프레임 4장 + summary.json | `frames/set1/` |
 | Set 2 추출 프레임 2장 + summary.json | `frames/set2/` |
 | E7용 프레임 간격별 프레임 | `frames/E7/every<N>/` (E7 실행 시 생성) |
@@ -32,7 +32,7 @@ pip install -r requirements.txt
 | 실험 통계와 그림 | `results/E1a/` … `results/E9/` |
 | 최종 파노라마 | `results/panorama_set1_final.jpg`, 설정과 H 행렬은 같은 이름의 `.json` |
 
-원본 영상은 GitHub 파일 크기 제한(100 MB)을 넘어서 저장소에 넣지 않았다(`.gitignore`). Set 1은 `20261213_161149.mp4`, Set 2는 `20261213_161321.mp4`다. 나머지 두 개는 예비로 찍은 영상이다.
+원본 영상은 GitHub의 파일 크기 제한인 100 MB를 넘어서 저장소에 넣지 않고 `.gitignore`로 제외했다. Set 1은 `20261213_161149.mp4`, Set 2는 `20261213_161321.mp4`다. 예비로 찍은 영상 2개는 실험에 쓰지 않아 올리지 않았다.
 
 E7만 원본 영상이 필요하다. 클라우드에서 Set 1 영상을 받아 저장소 최상위 폴더에 `set1.mp4`라는 이름으로 둔다. 다른 위치에 두었다면 `--video <경로>`로 지정한다.
 
