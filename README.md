@@ -24,14 +24,14 @@ pip install -r requirements.txt
 
 | 데이터 | 위치 |
 |---|---|
-| 원본 영상 2개, Set1과 Set2 | 클라우드 링크: https://drive.google.com/drive/folders/1ZN7XfzPXzPzNzA87VR6zmYXuV9eUg0-a?usp=sharing |
+| 원본 영상 2개, Set 1과 Set 2 | 클라우드 링크: https://drive.google.com/drive/folders/1ZN7XfzPXzPzNzA87VR6zmYXuV9eUg0-a?usp=sharing |
 | Set 1 추출 프레임 4장 + summary.json | `frames/set1/` |
 | Set 2 추출 프레임 2장 + summary.json | `frames/set2/` |
-| E7용 프레임 간격별 프레임 | `frames/E7/every<N>/` (E7 실행 시 생성) |
+| E7용 프레임 간격별 프레임, E7 실행 시 생성 | `frames/E7/every<N>/` |
 | 체크포인트 3쌍 × 5점 | `checkpoints/check_point_set1.json` |
+| Set 2 체크포인트 1쌍 × 5점, E9용 | `checkpoints/check_point_set2.json` |
 | 실험 통계와 그림 | `results/E1a/` … `results/E9/` |
 | 최종 파노라마 | `results/panorama_set1_final.jpg`, 설정과 H 행렬은 같은 이름의 `.json` |
-| Set 2 체크포인트 1쌍 × 5점, E9용 | `checkpoints/check_point_set2.json` |
 
 원본 영상은 GitHub의 파일 크기 제한인 100 MB를 넘어서 저장소에 넣지 않고 `.gitignore`로 제외했다. Set 1은 `20261213_161149.mp4`, Set 2는 `20261213_161321.mp4`다. 예비로 찍은 영상 2개는 실험에 쓰지 않아 올리지 않았다.
 
