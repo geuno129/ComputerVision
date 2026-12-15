@@ -1,0 +1,199 @@
+{
+  "settings": {
+    "checkpoints": "checkpoints/check_point_set2.json",
+    "frames": "frames/set2",
+    "near_points": [
+      1,
+      2
+    ],
+    "far_points": [
+      3,
+      4,
+      5
+    ],
+    "reference": "Set 1 check-point error 3-6 px (E1a, E3)"
+  },
+  "summary": {
+    "harris": {
+      "mean_px": 251.33,
+      "near_mean_px": 270.16,
+      "far_mean_px": 238.78,
+      "inliers": 4
+    },
+    "sift": {
+      "mean_px": 773.23,
+      "near_mean_px": 789.05,
+      "far_mean_px": 762.68,
+      "inliers": 4
+    },
+    "fit_on_points": {
+      "mean_px": 31.0,
+      "near_mean_px": 12.85,
+      "far_mean_px": 43.1
+    },
+    "horizontal_shift_px": [
+      628.0,
+      613.0,
+      216.0,
+      397.0,
+      168.0
+    ],
+    "set1_fit_on_points_mean_px": {
+      "0-1": 0.85,
+      "1-2": 2.39,
+      "2-3": 1.48
+    }
+  },
+  "rows": [
+    {
+      "detector": "harris",
+      "point": 1,
+      "kind": "near",
+      "x": 764.0,
+      "y": 424.0,
+      "x2": 136.0,
+      "y2": 397.0,
+      "error_px": 291.51
+    },
+    {
+      "detector": "harris",
+      "point": 2,
+      "kind": "near",
+      "x": 996.0,
+      "y": 426.0,
+      "x2": 383.0,
+      "y2": 400.0,
+      "error_px": 248.8
+    },
+    {
+      "detector": "harris",
+      "point": 3,
+      "kind": "far",
+      "x": 595.0,
+      "y": 305.0,
+      "x2": 379.0,
+      "y2": 285.0,
+      "error_px": 209.34
+    },
+    {
+      "detector": "harris",
+      "point": 4,
+      "kind": "far",
+      "x": 477.0,
+      "y": 362.0,
+      "x2": 80.0,
+      "y2": 337.0,
+      "error_px": 257.49
+    },
+    {
+      "detector": "harris",
+      "point": 5,
+      "kind": "far",
+      "x": 594.0,
+      "y": 313.0,
+      "x2": 426.0,
+      "y2": 295.0,
+      "error_px": 249.52
+    },
+    {
+      "detector": "sift",
+      "point": 1,
+      "kind": "near",
+      "x": 764.0,
+      "y": 424.0,
+      "x2": 136.0,
+      "y2": 397.0,
+      "error_px": 937.48
+    },
+    {
+      "detector": "sift",
+      "point": 2,
+      "kind": "near",
+      "x": 996.0,
+      "y": 426.0,
+      "x2": 383.0,
+      "y2": 400.0,
+      "error_px": 640.62
+    },
+    {
+      "detector": "sift",
+      "point": 3,
+      "kind": "far",
+      "x": 595.0,
+      "y": 305.0,
+      "x2": 379.0,
+      "y2": 285.0,
+      "error_px": 670.33
+    },
+    {
+      "detector": "sift",
+      "point": 4,
+      "kind": "far",
+      "x": 477.0,
+      "y": 362.0,
+      "x2": 80.0,
+      "y2": 337.0,
+      "error_px": 989.65
+    },
+    {
+      "detector": "sift",
+      "point": 5,
+      "kind": "far",
+      "x": 594.0,
+      "y": 313.0,
+      "x2": 426.0,
+      "y2": 295.0,
+      "error_px": 628.06
+    },
+    {
+      "detector": "fit_on_points",
+      "point": 1,
+      "kind": "near",
+      "x": 764.0,
+      "y": 424.0,
+      "x2": 136.0,
+      "y2": 397.0,
+      "error_px": 12.31
+    },
+    {
+      "detector": "fit_on_points",
+      "point": 2,
+      "kind": "near",
+      "x": 996.0,
+      "y": 426.0,
+      "x2": 383.0,
+      "y2": 400.0,
+      "error_px": 13.38
+    },
+    {
+      "detector": "fit_on_points",
+      "point": 3,
+      "kind": "far",
+      "x": 595.0,
+      "y": 305.0,
+      "x2": 379.0,
+      "y2": 285.0,
+      "error_px": 67.72
+    },
+    {
+      "detector": "fit_on_points",
+      "point": 4,
+      "kind": "far",
+      "x": 477.0,
+      "y": 362.0,
+      "x2": 80.0,
+      "y2": 337.0,
+      "error_px": 10.18
+    },
+    {
+      "detector": "fit_on_points",
+      "point": 5,
+      "kind": "far",
+      "x": 594.0,
+      "y": 313.0,
+      "x2": 426.0,
+      "y2": 295.0,
+      "error_px": 51.4
+    }
+  ]
+}
