@@ -16,7 +16,7 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-`requirements.txt`에는 numpy, opencv-python, matplotlib가 들어 있다. OpenCV는 이미지·영상 입출력, 색 변환, 그리기, 그리고 결과 교차 검증에만 쓴다. 파이프라인의 각 단계는 NumPy와 `numpy.linalg`로만 구현했다.
+`requirements.txt`에는 확인한 버전인 numpy 2.4.6, opencv-python 5.1.0.95, matplotlib 3.11.2를 고정해 두었다. OpenCV는 이미지·영상 입출력, 색 변환, 그리기, 그리고 결과 교차 검증에만 쓴다. 파이프라인의 각 단계는 NumPy와 `numpy.linalg`로만 구현했다.
 
 경로에 한글이 없는 폴더에서 실행한다. 한글 경로에서는 OpenCV가 파일을 열지 못하는 경우가 있다. 모든 명령은 저장소 최상위 폴더에서 실행한다.
 
