@@ -24,7 +24,7 @@ pip install -r requirements.txt
 
 | 데이터 | 위치 |
 |---|---|
-| 원본 영상 4개 | 클라우드 링크: https://drive.google.com/drive/folders/1ZN7XfzPXzPzNzA87VR6zmYXuV9eUg0-a?usp=sharing |
+| 원본 영상 4개 | 클라우드 링크: 추가 예정 |
 | Set 1 추출 프레임 4장 + summary.json | `frames/set1/` |
 | Set 2 추출 프레임 2장 + summary.json | `frames/set2/` |
 | E7용 프레임 간격별 프레임 | `frames/E7/every<N>/` (E7 실행 시 생성) |
@@ -114,8 +114,8 @@ tests/              단계별 확인 스크립트
 checkpoints/        손으로 찍은 체크포인트
 frames/             추출 프레임
 results/            결과 (실행 시 생성)
-report/             실험 전 예측, 결과 비교
-archive/            작업 중 README, 첫 버전 코드 (제출 대상 아님, 기록용)
+report/             예측과 결과 비교
+archive/            첫 버전 코드와 첫 강의 범위 문서 (제출 대상 아님, 기록용)
 ```
 
 | 단계 | 파일 · 함수 | 하는 일 | 강의 |
@@ -156,9 +156,8 @@ archive/            작업 중 README, 첫 버전 코드 (제출 대상 아님, 
 
 | 파일 | 내용 |
 |---|---|
-| `report/predictions_v3.md` | 실험 전에 쓴 예측. 커밋 시각이 실행 전 기록 |
-| `report/results_comparison.md` | 예측과 결과 비교 |
+| `report/results_comparison.md` | 실험마다 실행 전에 쓴 예측과 결과 비교 |
 | `LECTURE_SCOPE_v2.md` | 강의 범위 기준과 강의 밖 항목 |
-| `archive/` | 작업 중 README(v2, v4, v5), 첫 강의 범위 문서, 첫 버전 코드. 날짜별 진행 기록이 남아 있음 |
+| `archive/` | 첫 버전 코드와 첫 강의 범위 문서 |
 
 보고서는 PDF로 따로 제출했다. AI 사용 기록과 날짜별 실패·수정 로그는 보고서 5, 6절에 있다.
