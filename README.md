@@ -8,7 +8,7 @@
 
 ## 1. 설치
 
-Python 3과 가상환경을 쓴다. Windows PowerShell 기준이다.
+Python 3.11과 가상환경에서 확인했다. Windows PowerShell 기준이다.
 
 ```
 python -m venv .venv
@@ -31,7 +31,7 @@ pip install -r requirements.txt
 | 체크포인트 3쌍 × 5점 | `checkpoints/check_point_set1.json` |
 | Set 2 체크포인트 1쌍 × 5점, E9용 | `checkpoints/check_point_set2.json` |
 | 실험 통계와 그림 | `results/E1a/` … `results/E9/` |
-| 최종 파노라마 | `results/panorama_set1_final.jpg`, 설정과 H 행렬은 같은 이름의 `.json` |
+| 최종 파노라마 | Set 1: `results/panorama_set1_final.jpg`, Set 2: `results/panorama_set2_final.jpg`, 설정과 H 행렬은 같은 이름의 `.json` |
 
 원본 영상은 GitHub의 파일 크기 제한인 100 MB를 넘어서 저장소에 넣지 않고 `.gitignore`로 제외했다. Set 1은 `20261213_161149.mp4`, Set 2는 `20261213_161321.mp4`다. 예비로 찍은 영상 2개는 실험에 쓰지 않아 올리지 않았다.
 
@@ -49,15 +49,21 @@ python run.py --panorama --band 50 --name set1_final
 
 결과는 `results/panorama_set1_final.jpg`와 `results/panorama_set1_final.json`이다. 정상이면 쌍별 inlier가 46 / 27 / 272로 출력되고, 캔버스는 5657 × 2161이다.
 
-Set 2로 같은 파이프라인을 돌리면 실패하는 것이 정상이다. 원인 분석은 E9에 있다.
+Set 2로 같은 파이프라인을 돌리면 실패하는 것이 정상이다. 원인 분석은 E9에 있다. 결과는 `results/panorama_set2_final.jpg`와 `.json`이다.
 
 ```
-python run.py --panorama --frames frames/set2 --name set2
+python run.py --panorama --frames frames/set2 --band 50 --name set2_final
+```
+
+Set 2 체크포인트로 E9의 H 오차를 재려면 다음을 실행한다. 결과는 `results/E9/E9_checkpoints_*`에 저장된다.
+
+```
+python tests/check_e9_checkpoints.py
 ```
 
 ### 실험 E1a–E9
 
-실험 하나는 플래그 하나로 실행한다. 결과는 `results/<실험>/`에 `<실험>_table.csv`(표), `<실험>_stats.json`(설정과 전체 수치), 그림으로 저장된다.
+실험 하나는 플래그 하나로 실행한다. 결과는 `results/<실험>/`에 저장된다. `<실험>_table.csv`는 표, `<실험>_stats.json`은 설정과 전체 수치이고, 그림이 함께 저장된다.
 
 ```
 python run.py --exp all     # E1a–E9 전부, 약 3분
@@ -75,7 +81,7 @@ python run.py --exp E3      # 실험 하나만
 | E6 | `--exp E6` | 블렌딩 폭 0 / 10 / 50 / 200 px / 겹침 전체 | `E6_seams.png`, 폭별 파노라마 |
 | E7 | `--exp E7` | 프레임 간격 5 / 15 / 30 / 60, `set1.mp4` 필요 | `E7_plot.png` |
 | E8 | `--exp E8` | 기준 프레임 첫 프레임 vs 가운데 | 기준별 파노라마와 미리보기 |
-| E9 | `--exp E9` | Set 2(시차)에 Harris, SIFT | 매칭 그림, 겹침 그림 |
+| E9 | `--exp E9` | 시차가 있는 Set 2에 Harris, SIFT | 매칭 그림, 겹침 그림 |
 
 E1a와 E1b의 축소본·회전본 채점에는 제공된 `test_pairs.py`를 쓴다. 인접 프레임은 정답 변환을 모르므로 RANSAC inlier와 체크포인트 재투영 오차로 잰다.
 
@@ -125,7 +131,7 @@ archive/            첫 버전 코드와 첫 강의 범위 문서 (제출 대상
 | 1. Harris 검출 | `pano/harris.py` `detect_harris` | M 행렬 → R = det − α·trace² → 임계값 → NMS | L6 |
 | 1. SIFT 검출 | `pano/sift_detect.py` `detect_sift` | 가우시안 스케일 공간 4옥타브 → DoG → 26-이웃 극값 → 대비 임계값 0.03 | L6 |
 | 2. SIFT 기술자 | `pano/sift_desc.py` `describe_sift` | 36칸 주방향 → 16×16 창 회전 → 4×4 셀 × 8칸 = 128차원 → 길이 1 | L6 |
-| 2. 개선 SIFT (E1b) | `pano/sift_improved.py` `features` | Lowe 2004의 개선 5개를 스위치로. 모두 끄면 강의 버전과 같음 | 강의 밖 |
+| 2. E1b용 개선 SIFT | `pano/sift_improved.py` `features` | Lowe 2004의 개선 5개를 스위치로. 모두 끄면 강의 버전과 같음 | 강의 밖 |
 | 3. 매칭 | `pano/match.py` `match_ratio` | 최근접 + ratio test | L6 |
 | 4. 호모그래피 | `pano/homography.py` `ransac` | 좌표 정규화 → DLT → RANSAC → inlier 전체로 재계산 | L7 |
 | 5. 체이닝 | `pano/chain.py` `chain_homographies` | 인접 H를 곱해 기준 프레임 좌표계로, 캔버스 크기 결정 | L7 |
@@ -151,8 +157,8 @@ archive/            첫 버전 코드와 첫 강의 범위 문서 (제출 대상
 
 자세한 근거는 `LECTURE_SCOPE_v2.md`와 보고서 4.3절에 있다.
 
-- 과제가 요구하거나 힌트로 준 것: 좌표 정규화(Hartley 1997), inlier 전체로 재계산, 여러 장 체이닝과 기준 프레임 선택, 대비 임계값 0.03(Lowe 2004), RANSAC 필요 반복 수 공식(Fischler & Bolles 1981), E1b의 SIFT 개선(Lowe 2004).
-- 구현 중 문제가 생겨 넣은 것: 카메라 뒤쪽 점 제거(w′ ≤ 0), 캔버스 크기 제한, 가운데 기준 프레임 = (n−1)//2.
+- 과제가 요구하거나 힌트로 준 것: Hartley 1997의 좌표 정규화, inlier 전체로 재계산, 여러 장 체이닝과 기준 프레임 선택, Lowe 2004의 대비 임계값 0.03, Fischler & Bolles 1981의 RANSAC 필요 반복 수 공식, Lowe 2004에서 가져온 E1b의 SIFT 개선.
+- 구현 중 문제가 생겨 넣은 것: w′ ≤ 0인 카메라 뒤쪽 점 제거, 캔버스 크기 제한, 가운데 기준 프레임 = (n−1)//2.
 
 ## 6. 문서
 
