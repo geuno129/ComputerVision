@@ -1,0 +1,157 @@
+{
+  "reference": 1,
+  "canvas": [
+    5657,
+    2161
+  ],
+  "H_to_ref": [
+    [
+      [
+        2.879658298952849,
+        -0.07826982414159055,
+        -1623.1987741027087
+      ],
+      [
+        0.4138651207491911,
+        2.20018443316928,
+        -370.7845542791993
+      ],
+      [
+        0.0014235441208021783,
+        -0.00010385378614340891,
+        1.0
+      ]
+    ],
+    [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      [
+        0.32410687321186427,
+        -0.04059653546236427,
+        572.7616125288782
+      ],
+      [
+        -0.17061058327652387,
+        0.7555048372041857,
+        107.82799683986437
+      ],
+      [
+        -0.0005075778788874425,
+        -5.377305023440471e-05,
+        1.0
+      ]
+    ],
+    [
+      [
+        0.018458233166548377,
+        -0.07095199457973488,
+        850.7729456084251
+      ],
+      [
+        -0.24768500136750685,
+        0.7622696507787107,
+        108.42280618871527
+      ],
+      [
+        -0.0007409972650174813,
+        -8.807746428439662e-05,
+        1.0
+      ]
+    ]
+  ],
+  "frames": [
+    "frames/set1\\frame_000.jpg",
+    "frames/set1\\frame_001.jpg",
+    "frames/set1\\frame_002.jpg",
+    "frames/set1\\frame_003.jpg"
+  ],
+  "pairs": [
+    {
+      "matches": 67,
+      "inliers": 46,
+      "inlier_ratio": 0.6865671641791045,
+      "inliers_best_sample": 47,
+      "found_at_round": 51,
+      "iters": 500,
+      "tau": 3.0,
+      "refit": true,
+      "normalize": true,
+      "seed": 0,
+      "iters_needed_p99": 17,
+      "pair": "0-1",
+      "keypoints": [
+        927,
+        1022
+      ]
+    },
+    {
+      "matches": 49,
+      "inliers": 27,
+      "inlier_ratio": 0.5510204081632653,
+      "inliers_best_sample": 28,
+      "found_at_round": 121,
+      "iters": 500,
+      "tau": 3.0,
+      "refit": true,
+      "normalize": true,
+      "seed": 0,
+      "iters_needed_p99": 41,
+      "pair": "1-2",
+      "keypoints": [
+        1022,
+        1503
+      ]
+    },
+    {
+      "matches": 398,
+      "inliers": 272,
+      "inlier_ratio": 0.6834170854271356,
+      "inliers_best_sample": 246,
+      "found_at_round": 162,
+      "iters": 500,
+      "tau": 3.0,
+      "refit": true,
+      "normalize": true,
+      "seed": 0,
+      "iters_needed_p99": 30,
+      "pair": "2-3",
+      "keypoints": [
+        1503,
+        1886
+      ]
+    }
+  ],
+  "settings": {
+    "panorama": true,
+    "exp": null,
+    "frames": "frames/set1",
+    "video": "set1.mp4",
+    "name": "set1_final",
+    "out": "results",
+    "detector": "harris",
+    "ratio": 0.75,
+    "iters": 500,
+    "tau": 3.0,
+    "seed": 0,
+    "ref": "middle",
+    "warp": "inverse",
+    "interp": "bilinear",
+    "band": 50.0
+  },
+  "seconds": 10.3
+}
