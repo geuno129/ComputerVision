@@ -109,6 +109,8 @@ E1a와 E1b의 축소본·회전본 채점에는 제공된 `test_pairs.py`를 쓴
 
 RANSAC은 시드를 고정했다. 기본 시드는 0이고, E4는 시드 0–9로 10번 돌린다. 같은 프레임과 같은 명령이면 보고서와 같은 숫자가 나온다.
 
+새로 받은 저장소에서 3절의 명령을 모두 돌린 뒤 `python tests/check_reproduce.py`를 실행하면 커밋된 결과와 비교한다. 12/15에 새 폴더와 새 가상환경에서 확인했고 모든 결과 파일이 같았다.
+
 ## 4. 코드 구성: 단계마다 파일 하나
 
 ```
@@ -152,6 +154,7 @@ archive/            첫 버전 코드와 첫 강의 범위 문서 (제출 대상
 | `python tests/check_e1b.py` | 개선 SIFT의 스위치를 모두 끄면 강의 버전과 같은지 |
 | `python tests/check_checkpoints.py checkpoints/check_point_set1.json` | 체크포인트 형식과 점별 오차 |
 | `python tests/check_e9_checkpoints.py` | Set 2 체크포인트로 E9의 H 오차와 5점에 직접 맞춘 H의 오차 |
+| `python tests/check_reproduce.py` | 다시 만든 `results/`가 Git에 커밋된 결과와 같은지, 실행 시간만 빼고 비교 |
 
 ## 5. 강의 밖에서 들어간 것
 
