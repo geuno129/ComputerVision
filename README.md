@@ -24,11 +24,12 @@ pip install -r requirements.txt
 
 | 데이터 | 위치 |
 |---|---|
-| 원본 영상 2개, Set1과 Set2 | 클라우드 링크: https://drive.google.com/drive/folders/1ZN7XfzPXzPzNzA87VR6zmYXuV9eUg0-a?usp=sharing |
+| 원본 영상 2개, Set 1과 Set 2 | 클라우드 링크: https://drive.google.com/drive/folders/1ZN7XfzPXzPzNzA87VR6zmYXuV9eUg0-a?usp=sharing |
 | Set 1 추출 프레임 4장 + summary.json | `frames/set1/` |
 | Set 2 추출 프레임 2장 + summary.json | `frames/set2/` |
-| E7용 프레임 간격별 프레임 | `frames/E7/every<N>/` (E7 실행 시 생성) |
+| E7용 프레임 간격별 프레임, E7 실행 시 생성 | `frames/E7/every<N>/` |
 | 체크포인트 3쌍 × 5점 | `checkpoints/check_point_set1.json` |
+| Set 2 체크포인트 1쌍 × 5점, E9용 | `checkpoints/check_point_set2.json` |
 | 실험 통계와 그림 | `results/E1a/` … `results/E9/` |
 | 최종 파노라마 | `results/panorama_set1_final.jpg`, 설정과 H 행렬은 같은 이름의 `.json` |
 
@@ -144,6 +145,7 @@ archive/            첫 버전 코드와 첫 강의 범위 문서 (제출 대상
 | `python tests/check_step8.py` | SIFT 검출기 키포인트, Harris와 비교 |
 | `python tests/check_e1b.py` | 개선 SIFT의 스위치를 모두 끄면 강의 버전과 같은지 |
 | `python tests/check_checkpoints.py checkpoints/check_point_set1.json` | 체크포인트 형식과 점별 오차 |
+| `python tests/check_e9_checkpoints.py` | Set 2 체크포인트로 E9의 H 오차와 5점에 직접 맞춘 H의 오차 |
 
 ## 5. 강의 밖에서 들어간 것
 
