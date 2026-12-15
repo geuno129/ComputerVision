@@ -1,0 +1,16 @@
+# Videos are too large for GitHub (100 MB per file limit): share them with a cloud link instead
+*.mp4
+*.mov
+*_h264.mp4
+
+# Python cache and virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# Editor and OS files
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
