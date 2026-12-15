@@ -1,0 +1,85 @@
+{
+  "reference": 0,
+  "canvas": [
+    1280,
+    824
+  ],
+  "H_to_ref": [
+    [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    [
+      [
+        0.948935165219957,
+        -8.625855519963903,
+        920.1676799194306
+      ],
+      [
+        0.18823561849869716,
+        -1.7847078978627635,
+        192.01143713867697
+      ],
+      [
+        0.0010402622533164639,
+        -0.009394291256187754,
+        1.0
+      ]
+    ]
+  ],
+  "frames": [
+    "frames/set2\\frame_000.jpg",
+    "frames/set2\\frame_001.jpg"
+  ],
+  "pairs": [
+    {
+      "matches": 4,
+      "inliers": 4,
+      "inlier_ratio": 1.0,
+      "inliers_best_sample": 4,
+      "found_at_round": 0,
+      "iters": 500,
+      "tau": 3.0,
+      "refit": true,
+      "normalize": true,
+      "seed": 0,
+      "iters_needed_p99": 1,
+      "pair": "0-1",
+      "keypoints": [
+        726,
+        1711
+      ]
+    }
+  ],
+  "settings": {
+    "panorama": true,
+    "exp": null,
+    "frames": "frames/set2",
+    "video": "set1.mp4",
+    "name": "set2_final",
+    "out": "results",
+    "detector": "harris",
+    "ratio": 0.75,
+    "iters": 500,
+    "tau": 3.0,
+    "seed": 0,
+    "ref": "middle",
+    "warp": "inverse",
+    "interp": "bilinear",
+    "band": 50.0
+  },
+  "seconds": 1.4
+}
