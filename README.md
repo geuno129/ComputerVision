@@ -31,6 +31,7 @@ pip install -r requirements.txt
 | 체크포인트 3쌍 × 5점 | `checkpoints/check_point_set1.json` |
 | 실험 통계와 그림 | `results/E1a/` … `results/E9/` |
 | 최종 파노라마 | `results/panorama_set1_final.jpg`, 설정과 H 행렬은 같은 이름의 `.json` |
+| Set 2 체크포인트 1쌍 × 5점, E9용 | `checkpoints/check_point_set2.json` |
 
 원본 영상은 GitHub의 파일 크기 제한인 100 MB를 넘어서 저장소에 넣지 않고 `.gitignore`로 제외했다. Set 1은 `20261213_161149.mp4`, Set 2는 `20261213_161321.mp4`다. 예비로 찍은 영상 2개는 실험에 쓰지 않아 올리지 않았다.
 
