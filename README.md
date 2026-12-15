@@ -24,7 +24,7 @@ pip install -r requirements.txt
 
 | 데이터 | 위치 |
 |---|---|
-| 원본 영상 4개 | 클라우드 링크: (https://drive.google.com/drive/folders/1ZN7XfzPXzPzNzA87VR6zmYXuV9eUg0-a?usp=sharing) |
+| 원본 영상 4개 | 클라우드 링크: https://drive.google.com/drive/folders/1ZN7XfzPXzPzNzA87VR6zmYXuV9eUg0-a?usp=sharing |
 | Set 1 추출 프레임 4장 + summary.json | `frames/set1/` |
 | Set 2 추출 프레임 2장 + summary.json | `frames/set2/` |
 | E7용 프레임 간격별 프레임 | `frames/E7/every<N>/` (E7 실행 시 생성) |
