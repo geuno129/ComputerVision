@@ -145,6 +145,7 @@ archive/            첫 버전 코드와 첫 강의 범위 문서 (제출 대상
 | `python tests/check_step8.py` | SIFT 검출기 키포인트, Harris와 비교 |
 | `python tests/check_e1b.py` | 개선 SIFT의 스위치를 모두 끄면 강의 버전과 같은지 |
 | `python tests/check_checkpoints.py checkpoints/check_point_set1.json` | 체크포인트 형식과 점별 오차 |
+| `python tests/check_e9_checkpoints.py` | Set 2 체크포인트로 E9의 H 오차와 5점에 직접 맞춘 H의 오차 |
 
 ## 5. 강의 밖에서 들어간 것
 
